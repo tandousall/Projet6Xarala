@@ -1,0 +1,15 @@
+-- Création table "Prototypes"
+CREATE TABLE Prototypes (
+	id SERIAL PRIMARY KEY,
+    prenom VARCHAR(100) NOT NULL,
+    nom VARCHAR(20) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    bloodtype VARCHAR(50) NOT NULL
+);
+
+-- Insertion des données
+INSERT INTO Prototypes (prenom, nom, email, bloodtype) VALUES
+("Tandou", "SALL", "tandou@xarala.com", "O-"),
+("Bush", "Sall", "bush@xarala.co", "0+"),
+("Sokhna", "Sall", "sokhna@xarala.co", "AB"),
+("Famashou", "Sall", "famashou@xarala.co", "A");

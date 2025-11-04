@@ -1,0 +1,7 @@
+SELECT * FROM Prototypes;
+
+UPDATE Prototypes SET prenom = "Seynabou", email = "seynabou@xarala.co" WHERE id = 3;
+
+DELETE FROM Prototypes WHERE id = 4;
+
+SELECT * FROM Prototypes;
